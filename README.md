@@ -15,6 +15,7 @@ enslig forsørger (EF), barnetrygd (BA) og kontantstøtte (KS), og snakker med b
 - Åpne `http://localhost:8020` i nettleseren din
 
 Hente avhengigheter krever at du har et Personal Access Token i GitHub med SSO til Nav-IT. For å opprette det må du gjøre følgende:
+
 1. Lag/forny access token med read-rettigheter på pakker i GitHub (under developer settings)
 2. Logg inn på npm med `npm login --scope=@navikt --registry=https://npm.pkg.github.com` og benytt brukernavn, epost og tokenet du nettopp genererte
 
@@ -57,6 +58,7 @@ Scriptet bruker [nais-cli](https://cli.nais.io) og krever at du er pålogget nai
 automatisk.
 
 Vil du hente secreten manuelt:
+
 ```
 nais secret get azuread-familie-klage-frontend-lokal -e dev-gcp -t teamfamilie --with-values --reason "Lokal utvikling av familie-klage-frontend"
 ```
@@ -73,6 +75,7 @@ Merk at `nais secret get` uten `--with-values` ikke finner plattform-secrets som
 I virkeligheten opprettes en klagebehandling av fagsystemet (ef-sak, ba-sak eller ks-sak), og
 saksbehandler kommer hit via en lenke. Lokalt har vi derfor en testside som oppretter en
 dummy-behandling for deg.
+
 1. Start backend: kjør `ApplicationLocal` i [familie-klage](https://github.com/navikt/familie-klage).
    Den starter på port 8094 med mockede integrasjoner og en database i Docker.
 2. Start frontend med `pnpm start:lokal`.
