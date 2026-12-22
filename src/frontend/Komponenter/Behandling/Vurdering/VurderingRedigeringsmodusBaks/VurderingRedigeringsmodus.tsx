@@ -67,8 +67,13 @@ export const VurderingRedigeringsmodus = ({ behandling, vurdering }: VurderingRe
         settVisInterntNotat(!visInterntNotat);
     };
 
+    const forrigeVedtak = useRef(vedtak);
+
     useEffect(() => {
-        reset({ vedtak: vedtak });
+        if (forrigeVedtak.current !== vedtak) {
+            forrigeVedtak.current = vedtak;
+            reset({ vedtak: vedtak });
+        }
     }, [vedtak]);
 
     const skjemaverdierTilVurdering = (vurderingSkjemaverdier: VurderingSkjemaverdier): IVurdering => {
