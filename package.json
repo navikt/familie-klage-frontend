@@ -44,7 +44,7 @@
         "@navikt/ds-react": "8.24.0",
         "@navikt/familie-backend": "11.0.6",
         "@navikt/familie-logging": "7.0.11",
-        "@navikt/land-verktoy": "16.0.16",
+        "@navikt/land-verktoy": "16.0.18",
         "axios": "1.23.0",
         "constate": "4.0.0",
         "date-fns": "4.4.0",
@@ -63,7 +63,7 @@
         "uuid": "14.0.3"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.11",
+        "@biomejs/biome": "2.6.12",
         "@testing-library/dom": "10.4.2",
         "@testing-library/jest-dom": "8.0.0",
         "@testing-library/react": "16.3.3",
@@ -81,7 +81,7 @@
         "lint-staged": "17.7.1",
         "postcss": "8.5.35",
         "typescript": "7.1.2",
-        "vite": "8.4.5",
+        "vite": "8.4.6",
         "vitest": "5.1.2"
     }
 }
